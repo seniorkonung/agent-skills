@@ -1,0 +1,11 @@
+name: agent-skills-openspec
+version: 0.0.1
+targets:
+  - agent-skills
+  - codex
+  - claude
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+scripts: {}
