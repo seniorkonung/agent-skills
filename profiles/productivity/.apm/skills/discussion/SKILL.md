@@ -5,22 +5,28 @@ description: Maintains durable, scoped discussion documents for open-ended resea
 
 # Discussion
 
-Explore a topic as a thinking partner while preserving the durable results in
-`docs/discussions/`. The conversation stays free-form; the memory stays strict.
+Explore a topic as a thinking partner while preserving the durable results in a
+discussion document. The conversation stays free-form; the memory stays strict.
 A discussion document is a maintained map of the current understanding, not a
 transcript, meeting log, plan, or implementation artifact.
 
 Do not force the topic into a single deliverable or converge before the user is
 ready. Turn the dossier into a plan only when the user asks for planning.
 
+## Where Documents Live
+
+Use the place, file names, and tools the project has for discussions, as its
+instructions or its existing documents show. Only when it has none, use
+`docs/discussions/<kebab-case-topic>.md`.
+
 ## Start or Resume
 
-1. Inspect `docs/discussions/` before creating a document.
+1. Inspect the existing discussions before creating a document.
 2. Resume an existing document when it clearly covers the topic. If several
    documents plausibly match, ask the user which one to use.
-3. Otherwise, once the topic can be named, create
-   `docs/discussions/<kebab-case-topic>.md` early in the session. Explicitly
-   invoking this skill authorizes creation and maintenance of that document.
+3. Otherwise, once the topic can be named, create its document early in the
+   session. Explicitly invoking this skill authorizes creation and maintenance
+   of that document.
    If the skill was selected implicitly from a broad request, explain the
    durable dossier and get confirmation before the first write.
 4. Read the selected document completely before continuing. Inspect the
@@ -61,8 +67,9 @@ Curate the dossier instead of accumulating it:
   the overall picture and points to sections for detail; general lists hold
   only what no more specific section owns.
 
-Do not add YAML frontmatter, lifecycle statuses, or an archive mechanism. Every
-document in `docs/discussions/` is active; the user deletes obsolete ones.
+Do not add YAML frontmatter, lifecycle statuses, or an archive mechanism of your
+own, but keep the metadata a tool of the project maintains. Every discussion
+document is active; the user deletes obsolete ones.
 
 ## Branches and Outcomes
 

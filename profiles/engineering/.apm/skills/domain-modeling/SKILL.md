@@ -47,8 +47,9 @@ multiple contexts can keep system-wide and context-specific decisions separately
 │       └── docs/adr/
 ```
 
-Each ADR directory has its own `README.md` index. Create files lazily: a glossary
-when the first significant term is agreed, an ADR directory with its index when
+Each ADR directory has its own `README.md` index, unless the project lists its
+ADRs in another way, such as a tool that shows them. Create files lazily: a
+glossary when the first significant term is agreed, an ADR directory with its index when
 the first decision needs recording. Discover existing context boundaries before
 creating a root glossary; an absent map does not prove there is only one context.
 If the topic's scope remains ambiguous, ask which context it belongs to.
@@ -128,9 +129,9 @@ repository during an unrelated task.
 
 Before creating or editing an ADR or its index, read
 [ADR-FORMAT.md](./ADR-FORMAT.md). It defines when a decision merits a record,
-status handling, history preservation, and the adjacent `README.md` index.
+status handling, history preservation, and the index.
 
-Maintain the index in the same change as the ADR. Before finishing, check that
-the language coverage pass is complete, glossary additions explain concepts,
-agreed details have an appropriate home, and affected ADRs and indexes agree on
-status and replacement links.
+Maintain the index, where there is one, in the same change as the ADR. Before
+finishing, check that the language coverage pass is complete, glossary additions
+explain concepts, agreed details have an appropriate home, and affected ADRs and
+indexes agree on status and replacement links.

@@ -5,6 +5,10 @@ and status vocabulary. When none exist, use `docs/adr/` for the relevant scope
 and sequential filenames such as `0001-slug.md`. Keep system-wide and
 context-specific decisions in their respective directories.
 
+When the project keeps its ADRs with a tool that lists them, create and change
+them with that tool, use its numbering and fields, and skip the index: everything
+below about the `README.md` applies only without such a tool.
+
 Create a directory and its `README.md` index when the first ADR is needed. For an
 existing directory without an index, create the index when working on its ADRs.
 
